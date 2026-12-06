@@ -1,0 +1,41 @@
+{
+  "wu": "WU22c-anotador (reducción de fricción del bloqueo humano)",
+  "fecha": "2026-12-06T11:04:04-05:00",
+  "producto": "jev-norma",
+  "api_calls": 0,
+  "costo_usd": 0.0,
+  "paquete": {
+    "path": "wu22b/packet_blind.csv",
+    "sha256": "6bf9f669764d1f64e15d426bfe5fa74d96f76d53eae024cd903c42575a0a6a10",
+    "filas": 52
+  },
+  "html": {
+    "path": "wu22b/anotador.html",
+    "bytes": 44926,
+    "KB": 43.9
+  },
+  "checks": {
+    "payload_solo_id_source_text": true,
+    "ids_con_etiqueta_filtrada": [],
+    "offline_sin_http": true,
+    "sin_script_src": true,
+    "ids_en_gold": 52,
+    "ids_que_no_estan_en_gold": []
+  },
+  "round_trip": {
+    "exacto": {
+      "kappa": 1.0,
+      "n_comun": 52,
+      "veredicto": "fiable"
+    },
+    "6_alteradas": {
+      "kappa": 0.8092909535452323,
+      "n_comun": 52,
+      "veredicto": "fiable"
+    }
+  },
+  "criterio": {
+    "export_aceptado": true,
+    "medidor_discrimina": true
+  }
+}
